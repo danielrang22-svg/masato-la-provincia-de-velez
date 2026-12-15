@@ -19,10 +19,18 @@ Landing de pedidos por WhatsApp para **Masato La Provincia de Vélez**: masato d
 ```bash
 npm install          # dependencias
 npm run dev          # desarrollo en http://localhost:3000
-npm run check        # lint + typecheck + tests + build (gate obligatorio)
+npm run check        # lint + typecheck + tests (Vitest) + build (gate obligatorio)
+npm run test:e2e     # pruebas E2E en Chrome real sobre out/ (Playwright)
+npm run check:full   # check + test:e2e (gate completo)
 npm run build        # exportación estática en out/ (con basePath de GitHub Pages)
 npm run deploy       # publica out/ en la rama gh-pages
 ```
+
+## Pruebas
+
+- **Vitest + Testing Library (38 tests, 7 archivos)**: lógica del carrito, formato COP, mensaje de WhatsApp, datos/SEO, banner y flujos de compra en `src/components/*.test.tsx` (incluye `full-order.test.tsx`: varios productos, sabores, cantidades, totales, persistencia y carrito vacío).
+- **Playwright E2E (5 tests, `e2e/shop.spec.ts`)**: Chrome real contra el export estático servido con `scripts/serve-out.mjs` — carga completa sin errores de red (11 imágenes cargadas), pedido con 5 productos + sabores + cantidades + totales + WhatsApp + recarga + vaciado, carrito vacío (X, Escape, `Ir al catálogo`), móvil 390×844 y CTA de WhatsApp.
+- Comando único: `npm run check:full`.
 
 ## Estructura
 
@@ -30,6 +38,8 @@ npm run deploy       # publica out/ en la rama gh-pages
 src/data/        productos, sabores, nutrición y datos del negocio (fuente de la verdad)
 src/lib/         lógica pura: carrito, formato COP, mensaje de WhatsApp, JSON-LD
 src/components/  UI (Header, Hero, Flavors, Catalog, Mantecadas, Nutrition, CartDrawer…)
+e2e/             pruebas Playwright (shop.spec.ts)
+scripts/         servidor estático para E2E (serve-out.mjs)
 src/app/         layout (SEO + fuentes), page, sitemap, robots, manifest, icon, 404
 public/images/   4 fotos del producto (placeholders ilustrativos, ver abajo)
 public/og-image.png  tarjeta Open Graph 1200x630

@@ -19,6 +19,7 @@
 | 13 | SEO on-page: title/description con palabra clave, 18 keywords, JSON-LD `Bakery` + `WebSite` + `PreOrder`, alt texts y geo meta | ✅ |
 | 14 | Precio de mantecada ($22.000, Mantecada Completa, rinde ~8 porciones) en datos, UI, JSON-LD y tests | ✅ |
 | 15 | Title/H1/description/keywords con "masato de arroz y piña" según autocompletado real de Google Colombia | ✅ |
+| 16 | Pruebas completas: 8 tests de integración en `full-order.test.tsx` (38 Vitest en total) + 5 E2E Playwright en Chrome real (`e2e/shop.spec.ts`) + `npm run check:full` | ✅ |
 
 ## Pendientes (requieren material de la prima)
 - [ ] Validar tabla nutricional del mockup (datos inconsistentes: grasa saturada 9 g vs grasa total 0 g).
