@@ -1,0 +1,7 @@
+:HL["/masato-la-provincia-de-velez/_next/static/chunks/3u--04jymh0u9.css","style"]
+:HL["/masato-la-provincia-de-velez/_next/static/media/0393adb6c4b80dbd-s.p.0zem_9y19rte6.woff2","font",{"crossOrigin":"","type":"font/woff2"}]
+:HL["/masato-la-provincia-de-velez/_next/static/media/278a9fa4a156c562-s.p.27vw08z6_vw0m.woff2","font",{"crossOrigin":"","type":"font/woff2"}]
+:HL["/masato-la-provincia-de-velez/_next/static/media/77325a6a4c36b5c4-s.p.201ddt4no241u.woff2","font",{"crossOrigin":"","type":"font/woff2"}]
+:HL["/masato-la-provincia-de-velez/_next/static/media/a578f5d7fb5f6aac-s.p.23a_evq5rvm4m.woff2","font",{"crossOrigin":"","type":"font/woff2"}]
+1:[["children",{"s":"__PAGE__","h":160}]]
+0:{"b":"ObaYkhTKSd_nhV1e3hXFR","t":{"t":{"s":"","h":80,"c":"$Q1"}}}

@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" role="img" aria-label="La Provincia de Vélez">
+  <rect width="64" height="64" rx="14" fill="#780009"/>
+  <path d="M20 17h24l-3.5 27a5 5 0 0 1-5 4.4h-7A5 5 0 0 1 23.5 44L20 17Z" fill="#FFF9EA"/>
+  <path d="M22.2 31c4.2-3.4 8.6 2.6 13.2-.4 2.2-1.4 4-1.6 6-1l-1.2 9.4a5 5 0 0 1-5 4.4h-7a5 5 0 0 1-5-4.4L22.2 31Z" fill="#E49D32"/>
+  <rect x="18" y="13" width="28" height="5" rx="2.5" fill="#FFF9EA"/>
+</svg>

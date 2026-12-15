@@ -1,0 +1,5 @@
+User-Agent: *
+Allow: /
+
+Host: https://danielrang22-svg.github.io/masato-la-provincia-de-velez
+Sitemap: https://danielrang22-svg.github.io/masato-la-provincia-de-velez/sitemap.xml
