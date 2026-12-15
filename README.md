@@ -37,11 +37,12 @@ public/og-image.png  tarjeta Open Graph 1200x630
 
 ## Qué hace
 
-- Catálogo de 5 presentaciones con selector de sabor por producto y carrito persistente (`localStorage`, clave `lpv_cart`).
+- Catálogo de 5 presentaciones, cada una con su foto real, selector de sabor y carrito persistente (`localStorage`, clave `lpv_cart`).
+- Banner promocional en vino con las fotos de las presentaciones, titular de marca y CTA a catálogo/WhatsApp.
 - Mantecadas "por encargo" se agregan al pedido como **Por cotizar**.
 - El botón **Pedir por WhatsApp** arma el resumen (productos, cantidades, subtotal, nombre, barrio/dirección y notas) y abre `wa.me/573112473650`.
-- SEO: metadata, Open Graph/Twitter, canonical, `sitemap.xml`, `robots.txt`, manifest, JSON-LD (`Bakery` + `Offer`) y `og-image.png`.
-- Accesible: `<dialog>` nativo para el carrito, foco visible, etiquetas `aria`, `prefers-reduced-motion`.
+- SEO: title y meta description orientados a "masato de arroz" + 18 palabras clave, Open Graph/Twitter con `og-image.png` 1200×630, canonical, `sitemap.xml`, `robots.txt`, manifest y JSON-LD (`Bakery` con dirección Vélez, Santander + `WebSite` + ofertas de masato y mantecadas).
+- Accesible: `<dialog>` nativo para el carrito, foco visible, etiquetas `aria`, `prefers-reduced-motion`; solo la foto del hero carga con prioridad, las demás con `loading="lazy"`.
 
 ## Cambiar precios, productos o el número de WhatsApp
 
@@ -49,19 +50,23 @@ Todo vive en `src/data/products.ts` y `src/data/site.ts`. Al cambiar el número,
 
 ## Fotos
 
-Los links de imágenes del mockup de Stitch (`lh3.googleusercontent.com/aida/...`) ya no son públicos (redirigen a inicio de sesión de Google), así que `public/images/` usa 4 fotos ilustrativas generadas como **placeholder**.
+Las 11 fotos de `public/images/` son las imágenes reales del negocio generadas con Gemini (optimizadas a WebP con `sharp` desde los originales de 2048 px):
 
-Para poner las fotos reales del producto: reemplaza los archivos manteniendo el mismo nombre y proporción 4:3 (1024×768 recomendado):
+| Archivo | Uso |
+|---|---|
+| `hero-plaza.webp` | Hero (plaza de Vélez con todos los productos) |
+| `sabor-arroz-solo.webp` / `sabor-arroz-pina.webp` | Tarjetas de los dos sabores (recortes 4:3) |
+| `banner-arroz-solo.webp` / `banner-arroz-pina.webp` | Banner promocional (cuadradas) |
+| `mantecadas.webp` | Sección de mantecadas |
+| `productos/garrafa-5l.webp`, `garrafa-3l.webp`, `botella-2l.webp`, `botella-1l.webp`, `personal-250ml.webp` | Foto de cada tarjeta del catálogo |
 
-- `public/images/hero-masato.jpg`
-- `public/images/sabor-arroz-solo.jpg`
-- `public/images/sabor-arroz-pina.jpg`
-- `public/images/mantecadas.jpg`
+Para cambiar una foto: reemplaza el archivo con el mismo nombre (cuadradas 800×800 para productos, 900×900 banner, 900×675 sabores, 1600×900 hero) o actualiza la ruta/alt en `src/data/products.ts`. Si cambias una foto cuadrada por otra proporción, ajusta la clase `aspect-[...]` del componente.
 
 ## Pendientes de contenido (para la prima)
 
 - Validar la tabla nutricional del mockup (tiene datos inconsistentes: p. ej. grasa saturada 9 g con grasa total 0 g).
-- Fotos reales del producto y, si aplica, precio de las mantecadas.
+- Precio de las mantecadas (hoy "Por cotizar").
+- Algunas etiquetas de las fotos traen pequeños errores de texto propios de IA ("La Provicia de…"): regenerar las fotos si se quiere corregir.
 - Dominio propio: cuando exista, cambiar `REPO_BASE_PATH` en `next.config.ts` / `src/lib/asset.ts` y `SITE.productionUrl` en `src/data/site.ts`.
 
 ## Deploy

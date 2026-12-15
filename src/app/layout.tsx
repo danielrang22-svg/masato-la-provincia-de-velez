@@ -29,7 +29,7 @@ const OG_IMAGE = {
   url: `${SITE_URL}/og-image.png`,
   width: 1200,
   height: 630,
-  alt: "Masato La Provincia de Vélez — masato de arroz artesanal",
+  alt: "Masato de arroz casero La Provincia de Vélez en 5 presentaciones desde $4.000",
 };
 
 export const metadata: Metadata = {
@@ -37,17 +37,15 @@ export const metadata: Metadata = {
   title: { absolute: SITE.title },
   description: SITE.description,
   applicationName: SITE.name,
-  keywords: [
-    "masato de arroz",
-    "masato La Provincia de Vélez",
-    "masato artesanal",
-    "Arroz Solo",
-    "Arroz con Piña",
-    "mantecadas por encargo",
-    "bebida artesanal colombiana",
-    "pedir masato por WhatsApp",
-  ],
+  keywords: [...SITE.keywords],
+  authors: [{ name: SITE.name }],
+  creator: SITE.name,
+  publisher: SITE.name,
   alternates: { canonical: `${SITE_URL}/` },
+  other: {
+    "geo.region": "CO-SAN",
+    "geo.placename": "Vélez, Santander",
+  },
   openGraph: {
     type: "website",
     locale: SITE.locale,

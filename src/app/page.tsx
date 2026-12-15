@@ -1,3 +1,4 @@
+import { Banner } from "@/components/Banner";
 import { CartDrawer } from "@/components/CartDrawer";
 import { CartToast } from "@/components/CartToast";
 import { Catalog } from "@/components/Catalog";
@@ -26,6 +27,7 @@ export default function HomePage() {
         <main className="flex-1">
           <Hero />
           <Flavors />
+          <Banner />
           <Catalog />
           <Mantecadas />
           <Nutrition />

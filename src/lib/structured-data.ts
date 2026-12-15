@@ -9,29 +9,66 @@ export const STRUCTURED_DATA = [
     "@type": "Bakery",
     "@id": `${SITE_URL}/#negocio`,
     name: SITE.name,
+    alternateName: "Masato artesanal La Provincia de Vélez",
     description: SITE.description,
     url: `${SITE_URL}/`,
     image: `${SITE_URL}/og-image.png`,
+    logo: `${SITE_URL}/icon.svg`,
     telephone: `+${SITE.whatsappNumber}`,
     priceRange: "$4.000 - $35.000 COP",
     servesCuisine: "Colombiana",
     currenciesAccepted: SITE.currency,
-    makesOffer: {
-      "@type": "Offer",
-      itemOffered: {
-        "@type": "Product",
-        name: "Masato de arroz artesanal La Provincia de Vélez",
-        description:
-          "Masato de arroz casero en dos variedades, Arroz Solo y Arroz con Piña, en presentaciones de 250 ml a 5 litros. Mantecadas artesanales por encargo.",
-        image: [`${SITE_URL}/images/hero-masato.jpg`],
-        brand: { "@type": "Brand", name: SITE.brandName },
-      },
-      priceCurrency: SITE.currency,
-      lowPrice: Math.min(...prices),
-      highPrice: Math.max(...prices),
-      availability: "https://schema.org/InStock",
-      url: `${SITE_URL}/#catalogo`,
+    address: {
+      "@type": "PostalAddress",
+      addressLocality: SITE.locality,
+      addressRegion: SITE.region,
+      addressCountry: SITE.country,
     },
+    areaServed: `${SITE.locality}, ${SITE.region}`,
+    makesOffer: [
+      {
+        "@type": "Offer",
+        itemOffered: {
+          "@type": "Product",
+          name: "Masato de arroz artesanal La Provincia de Vélez",
+          description:
+            "Masato de arroz casero en dos variedades, Arroz Solo y Arroz con Piña, en presentaciones de 250 ml, 1 L, 2 L, 3 L y 5 L.",
+          image: [
+            `${SITE_URL}/images/hero-plaza.webp`,
+            `${SITE_URL}/images/productos/garrafa-5l.webp`,
+          ],
+          brand: { "@type": "Brand", name: SITE.brandName },
+          category: "Bebida fermentada de arroz",
+        },
+        priceCurrency: SITE.currency,
+        lowPrice: Math.min(...prices),
+        highPrice: Math.max(...prices),
+        availability: "https://schema.org/InStock",
+        url: `${SITE_URL}/#catalogo`,
+      },
+      {
+        "@type": "Offer",
+        itemOffered: {
+          "@type": "Product",
+          name: "Mantecadas artesanales por encargo La Provincia de Vélez",
+          description:
+            "Mantecadas horneadas bajo pedido con receta casera tradicional, ideales para Navidad, novenas y celebraciones en familia.",
+          image: [`${SITE_URL}/images/mantecadas.webp`],
+          brand: { "@type": "Brand", name: SITE.brandName },
+        },
+        availability: "https://schema.org/PreOrder",
+        url: `${SITE_URL}/#mantecadas`,
+      },
+    ],
+  },
+  {
+    "@context": "https://schema.org",
+    "@type": "WebSite",
+    "@id": `${SITE_URL}/#web`,
+    name: SITE.name,
+    url: `${SITE_URL}/`,
+    inLanguage: "es-CO",
+    publisher: { "@id": `${SITE_URL}/#negocio` },
   },
 ];
 

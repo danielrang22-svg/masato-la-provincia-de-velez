@@ -18,8 +18,8 @@ export function Flavors() {
               <Image
                 src={asset(card.image.src)}
                 alt={card.image.alt}
-                width={1024}
-                height={768}
+                width={900}
+                height={675}
                 sizes="(min-width: 768px) 240px, 100vw"
                 className="aspect-[4/3] w-full rounded-md object-cover sm:col-span-5"
               />

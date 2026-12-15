@@ -14,8 +14,12 @@
 | 9 | Verificación: `npm run check` verde, detector Impeccable (src) 0 findings, capturas 1440 y 390 | ✅ |
 | 10 | Publicación: repo GitHub + rama `gh-pages` + Pages activo + verificación HTTP (todo 200) | ✅ https://danielrang22-svg.github.io/masato-la-provincia-de-velez/ |
 
+| 11 | Fotos reales del producto (10 imágenes Gemini → 11 WebP optimizados en `public/images/`) en tarjetas, hero, sabores, mantecadas y OG | ✅ |
+| 12 | Banner promocional (`Banner.tsx`) entre Sabores y Catálogo con las 2 fotos de line-up | ✅ |
+| 13 | SEO on-page: title/description con palabra clave, 18 keywords, JSON-LD `Bakery` + `WebSite` + `PreOrder`, alt texts y geo meta | ✅ |
+
 ## Pendientes (requieren material de la prima)
-- [ ] Fotos reales del producto (reemplazar `public/images/*.jpg` con la misma proporción 4:3).
 - [ ] Validar tabla nutricional del mockup (datos inconsistentes: grasa saturada 9 g vs grasa total 0 g).
 - [ ] Precio de mantecadas (hoy "Por cotizar").
+- [ ] Regenerar fotos con etiquetas sin errores de texto de IA (opcional).
 - [ ] Dominio propio + Google Search Console / Google Business Profile.
