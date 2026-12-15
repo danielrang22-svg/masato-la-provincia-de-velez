@@ -120,7 +120,7 @@ describe("shop flow", () => {
       within(dialog).getByText("Arroz Solo · $35.000 c/u"),
     ).toBeInTheDocument();
     expect(
-      within(dialog).getByText("Por encargo · Precio por encargo"),
+      within(dialog).getByText("Por encargo · $22.000 c/u"),
     ).toBeInTheDocument();
 
     await user.click(
@@ -130,7 +130,7 @@ describe("shop flow", () => {
     );
     expect(within(dialog).getByLabelText("Cantidad: 2")).toBeInTheDocument();
     expect(document.getElementById("cart-subtotal")).toHaveTextContent(
-      "$70.000 + mantecada",
+      "$92.000",
     );
 
     await user.type(within(dialog).getByLabelText("Tu nombre"), "Camila Rodríguez");
@@ -159,11 +159,9 @@ describe("shop flow", () => {
       "• 2x Garrafa 5 Litros (Arroz Solo) — $70.000",
     );
     expect(message).toContain(
-      "• 1x Mantecada Artesanal (Por encargo) — Por cotizar",
+      "• 1x Mantecada Completa (Por encargo) — $22.000",
     );
-    expect(message).toContain(
-      "*Subtotal estimado:* $70.000 + encargo de mantecada",
-    );
+    expect(message).toContain("*Subtotal estimado:* $92.000");
     expect(message).toContain("*Nombre:* Camila Rodríguez");
     expect(message).toContain("*Dirección/Barrio:* Centro, Calle 10 # 4-25");
     expect(message).toContain("*Notas:* Para el sábado");
@@ -177,26 +175,26 @@ describe("shop flow", () => {
       screen.getByRole("button", { name: "Agregar encargo al carrito" }),
     );
     expect(
-      screen.getByText("Agregado: Mantecada Artesanal (Por encargo)"),
+      screen.getByText("Agregado: Mantecada Completa (Por encargo)"),
     ).toBeInTheDocument();
-    expect(floatingBar()).toHaveTextContent("Por cotizar");
+    expect(floatingBar()).toHaveTextContent("$22.000");
     first.unmount();
 
     resetCartStore(); // simulate a fresh page load
     renderShop();
 
     expect(floatingBar()).toHaveTextContent("Ver pedido (1)");
-    expect(floatingBar()).toHaveTextContent("Por cotizar");
+    expect(floatingBar()).toHaveTextContent("$22.000");
 
     await user.click(floatingBar());
     const dialog = screen.getByRole("dialog", { name: "Tu Pedido" });
     expect(document.getElementById("cart-subtotal")).toHaveTextContent(
-      "Por cotizar en WhatsApp",
+      "$22.000",
     );
 
     await user.click(
       within(dialog).getByRole("button", {
-        name: "Disminuir cantidad de Mantecada Artesanal (Por encargo)",
+        name: "Disminuir cantidad de Mantecada Completa (Por encargo)",
       }),
     );
     expect(

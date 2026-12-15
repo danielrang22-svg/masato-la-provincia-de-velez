@@ -5,6 +5,7 @@ import {
   FLAVOR_CARDS,
   HERO_IMAGE,
   MANTECADA_IMAGE,
+  MANTECADA_ORDER,
   PRODUCTS,
 } from "./products";
 import { SITE } from "./site";
@@ -41,9 +42,16 @@ describe("catálogo", () => {
   });
 });
 
+describe("mantecada", () => {
+  it("tiene precio publicado de $22.000 COP", () => {
+    expect(MANTECADA_ORDER.name).toBe("Mantecada Completa");
+    expect(MANTECADA_ORDER.price).toBe(22000);
+  });
+});
+
 describe("SEO on-page", () => {
-  it("el title cabe en el SERP y lidera con la palabra clave", () => {
-    expect(SITE.title.startsWith("Masato de arroz")).toBe(true);
+  it("el title cabe en el SERP y lidera con la búsqueda principal", () => {
+    expect(SITE.title.startsWith("Masato de arroz y piña")).toBe(true);
     expect(SITE.title.length).toBeGreaterThanOrEqual(50);
     expect(SITE.title.length).toBeLessThanOrEqual(60);
   });
@@ -52,18 +60,21 @@ describe("SEO on-page", () => {
     expect(SITE.description.length).toBeGreaterThanOrEqual(140);
     expect(SITE.description.length).toBeLessThanOrEqual(160);
     expect(SITE.description).toContain("WhatsApp");
+    expect(SITE.description.toLowerCase()).toContain("masato de arroz y piña");
   });
 
-  it("las palabras clave cubren producto, variedades, sabores y mantecadas", () => {
+  it("las palabras clave cubren las búsquedas reales de masato y mantecadas", () => {
     const keywords = SITE.keywords.join(" | ");
     for (const term of [
       "masato de arroz",
+      "masato de arroz y piña",
       "masato de arroz con piña",
-      "masato artesanal",
-      "La Provincia de Vélez",
+      "masato santandereano",
       "comprar masato de arroz",
+      "donde comprar masato de arroz",
       "masato a domicilio",
       "mantecadas por encargo",
+      "mantecada completa",
     ]) {
       expect(keywords).toContain(term);
     }

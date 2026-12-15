@@ -27,3 +27,4 @@
 | 2026-12-14 | En rutas sincronizadas con OneDrive, jsdom tarda >5 s en montar; el timeout por defecto de Vitest (5000 ms) genera fallos intermitentes | `testTimeout: 30000` en `vitest.config.mts` |
 | 2026-12-14 | Los links de imágenes del mockup Stitch (`lh3.googleusercontent.com/aida/...`) caducan y redirigen a login de Google | Descargar assets al repo siempre; para este proyecto se generaron 4 placeholders ilustrativos |
 | 2026-12-14 | `generate_image` del harness falló ("Invalid credential") | Fallback: `image.pollinations.ai` (modelo gratuito, límite 1 img/45 s, marca de agua abajo → recortar) + `sharp` |
+| 2026-12-14 | Para elegir keywords con datos reales sin Ahrefs/SEMrush: `https://suggestqueries.google.com/complete/search?client=firefox&hl=es&gl=co&q=<prefijo>` (autocompletado de Google Colombia, gratis y sin key) | "masato de arroz y piña" salió #4 en "masato"; se usa en title, H1, description y keywords |
