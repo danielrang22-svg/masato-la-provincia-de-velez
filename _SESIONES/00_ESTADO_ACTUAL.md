@@ -1,5 +1,5 @@
 # Estado actual — Masato La Provincia de Vélez
-Actualizado: 2026-12-14 20:26 | Sesión: 2026-12-14_2024_landing-produccion.md
+Actualizado: 2026-12-14 20:31 | Sesión: 2026-12-14_2024_landing-produccion.md
 
 ## Objetivo del proyecto
 Landing web de pedidos por WhatsApp para Masato La Provincia de Vélez: masato de arroz artesanal (Arroz Solo / Arroz con Piña) en 5 presentaciones y mantecadas por encargo.
@@ -11,10 +11,12 @@ Landing web de pedidos por WhatsApp para Masato La Provincia de Vélez: masato d
 - [x] SEO: metadata, OG/Twitter, canonical, sitemap, robots, manifest, JSON-LD, `og-image.png`, icono
 - [x] `npm run check` en verde: lint ✅ · typecheck ✅ · 22 tests ✅ · build ✅
 - [x] Detector Impeccable sobre `src` → 0 findings; capturas 1440×900 y 390×844 revisadas
-- [x] Repo GitHub + rama `gh-pages` + GitHub Pages activo → https://danielrang22-svg.github.io/masato-la-provincia-de-velez/
+- [x] Repo GitHub + rama `gh-pages` + GitHub Pages activo → https://danielrang22-svg.github.io/masato-la-provincia-de-velez/ (PR #1 fusionado)
+- [x] Verificación HTTP post-deploy: HTML, 4 imágenes, og-image, icono, robots, sitemap, manifest, CSS y JS → todos 200
+- [x] Lecciones registradas en bandeja: L-20261214-202912 … L-20261214-202915
 
 ## En curso
-- [ ] Verificación HTTP de la URL publicada
+- Sin tareas técnicas abiertas.
 
 ## Decisiones vigentes
 | Fecha | Decisión | Motivo |

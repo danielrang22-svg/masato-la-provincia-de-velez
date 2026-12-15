@@ -30,16 +30,22 @@ Convertir el mockup Stitch (`Downloads/stitch_la_provincia_de_v_lez_store/code.h
 - SEO verificado en `out/`: title 54 chars, meta description 150, canonical, OG/Twitter con `og-image.png` 1200×630, JSON-LD `Bakery`+`Offer` ($4.000–$35.000), `robots.txt`, `sitemap.xml`, manifest, 1 solo `h1`, 4 `<img>` con alt, todas las URLs bajo `/masato-la-provincia-de-velez/`.
 
 ## Publicación
-- Repo: `https://github.com/danielrang22-svg/masato-la-provincia-de-velez` (público) — rama `feature/landing-masato` + PR a `main`.
-- Deploy: `npm run build` → `npm run deploy` (`gh-pages -d out --dotfiles`).
-- URL: `https://danielrang22-svg.github.io/masato-la-provincia-de-velez/` (verificación HTTP 200 pendiente al cierre de esta nota).
+- Repo: `https://github.com/danielrang22-svg/masato-la-provincia-de-velez` (público) — rama `feature/landing-masato` + PR #1 fusionado a `main`.
+- Deploy: `npm run build` → `npm run deploy` (`gh-pages -d out --dotfiles`); GitHub Pages con origen en `gh-pages` (carpeta raíz), `https_enforced: true`.
+- URL: `https://danielrang22-svg.github.io/masato-la-provincia-de-velez/`
+
+### Verificación post-deploy (2026-12-14 20:29)
+- `GET /` → **200**, 74.855 B, título `Masato La Provincia de Vélez | Masato de arroz artesanal` (el primer intento dio 404 mientras Pages construía; ~10 s después 200).
+- `200` en `images/hero-masato.jpg` (35 KB), `sabor-arroz-solo.jpg` (41 KB), `sabor-arroz-pina.jpg` (43 KB), `mantecadas.jpg` (46 KB), `og-image.png` (350 KB), `icon.svg`, `robots.txt`, `sitemap.xml`, `manifest.webmanifest`, CSS y 3 chunks JS referenciados por el HTML.
+- Captura de la URL real con `impeccable shot --viewport 1440x900`: fuentes, imágenes y estilos cargando correctamente.
 
 ## Aprendizajes
-- En esta máquina `npx`/`node` desde git-bash fallan por el shim de npm; ejecutar npm siempre desde PowerShell/cmd.
-- Vitest 5 + `@types/node@^20` del scaffold = ERESOLVE; subir `@types/node` a `^24`.
-- jsdom en carpeta OneDrive puede tardar >5 s: subir `testTimeout` evita fallos intermitentes (y un test que expira contamina al siguiente).
-- Assets de mockups Stitch no son permanentes: descargarlos al repo cuanto antes; si no, plan B de placeholders.
+- En esta máquina `npx`/`node` desde git-bash fallan por el shim de npm; ejecutar npm siempre desde PowerShell/cmd. (Registrado en bandeja: L-20261214-202914.)
+- Vitest 5 + `@types/node@^20` del scaffold = ERESOLVE; subir `@types/node` a `^24`. (Registrado: L-20261214-202915.)
+- jsdom en carpeta OneDrive puede tardar >5 s: subir `testTimeout` evita fallos intermitentes (y un test que expira contamina al siguiente). (Registrado: L-20261214-202913.)
+- Assets de mockups Stitch no son permanentes: descargarlos al repo cuanto antes; si no, plan B de placeholders. (Registrado: L-20261214-202912.)
 - `sharp` sirve para recortar/optimizar fotos y para componer la imagen Open Graph sin headless browser.
+- `gh-pages -d out --dotfiles` publica y GitHub Pages queda sirviendo desde `gh-pages` sin pasos extra; el primer GET puede dar 404 unos segundos mientras compila.
 
 ## Skills usadas
 - `test-driven-development` (lógica pura con RED→GREEN)
@@ -54,7 +60,7 @@ Convertir el mockup Stitch (`Downloads/stitch_la_provincia_de_v_lez_store/code.h
 - [ ] Dominio propio + Search Console / Google Business Profile.
 
 ## Próximo paso
-Verificar la URL publicada (HTTP 200 en HTML, imágenes, CSS y og-image) y compartir el link con la prima.
+Compartir el link con la prima y pedirle fotos reales del producto + confirmación de la tabla nutricional y precio de mantecadas.
 
 ## Comandos
 - `npm run dev` · `npm run check` · `npm run build` · `npm run deploy`

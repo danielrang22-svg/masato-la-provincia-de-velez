@@ -12,7 +12,7 @@
 | 7 | SEO: metadata, OG/Twitter, canonical, sitemap, robots, manifest, JSON-LD, `og-image.png`, icono | ✅ |
 | 8 | Imágenes: 4 fotos placeholder 1024×768 en `public/images/` | ✅ |
 | 9 | Verificación: `npm run check` verde, detector Impeccable (src) 0 findings, capturas 1440 y 390 | ✅ |
-| 10 | Publicación: repo GitHub + rama `gh-pages` + Pages activo | ⏳ en curso |
+| 10 | Publicación: repo GitHub + rama `gh-pages` + Pages activo + verificación HTTP (todo 200) | ✅ https://danielrang22-svg.github.io/masato-la-provincia-de-velez/ |
 
 ## Pendientes (requieren material de la prima)
 - [ ] Fotos reales del producto (reemplazar `public/images/*.jpg` con la misma proporción 4:3).
