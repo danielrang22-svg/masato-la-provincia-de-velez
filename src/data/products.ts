@@ -1,12 +1,18 @@
 export const FLAVORS = ["Arroz Solo", "Arroz con Piña"] as const;
 export type Flavor = (typeof FLAVORS)[number];
 
+export type ProductImage = {
+  src: string;
+  alt: string;
+};
+
 export type Product = {
   id: string;
   name: string;
   subtitle: string;
   price: number;
   badge: string | null;
+  image: ProductImage;
 };
 
 export const PRODUCTS: readonly Product[] = [
@@ -16,6 +22,10 @@ export const PRODUCTS: readonly Product[] = [
     subtitle: "Ideal para reuniones y novenas",
     price: 35000,
     badge: "Más rendidor",
+    image: {
+      src: "/images/productos/garrafa-5l.webp",
+      alt: "Garrafa de masato de arroz La Provincia de Vélez de 5 litros",
+    },
   },
   {
     id: "garrafa-3l",
@@ -23,6 +33,10 @@ export const PRODUCTS: readonly Product[] = [
     subtitle: "Perfecta para compartir en casa",
     price: 20000,
     badge: "Familiar",
+    image: {
+      src: "/images/productos/garrafa-3l.webp",
+      alt: "Garrafa de masato de arroz La Provincia de Vélez de 3 litros",
+    },
   },
   {
     id: "botella-2l",
@@ -30,6 +44,10 @@ export const PRODUCTS: readonly Product[] = [
     subtitle: "Para la mesa del fin de semana",
     price: 12000,
     badge: null,
+    image: {
+      src: "/images/productos/botella-2l.webp",
+      alt: "Botella de masato de arroz La Provincia de Vélez de 2 litros",
+    },
   },
   {
     id: "botella-1l",
@@ -37,6 +55,10 @@ export const PRODUCTS: readonly Product[] = [
     subtitle: "Práctica y refrescante",
     price: 8000,
     badge: null,
+    image: {
+      src: "/images/productos/botella-1l.webp",
+      alt: "Botella de masato de arroz La Provincia de Vélez de 1 litro",
+    },
   },
   {
     id: "personal-250ml",
@@ -44,6 +66,10 @@ export const PRODUCTS: readonly Product[] = [
     subtitle: "Porción individual lista para llevar",
     price: 4000,
     badge: "Para probar",
+    image: {
+      src: "/images/productos/personal-250ml.webp",
+      alt: "Botella personal de masato de arroz La Provincia de Vélez de 250 ml",
+    },
   },
 ];
 
@@ -55,34 +81,49 @@ export const MANTECADA_ORDER = {
 } as const;
 
 export const HERO_IMAGE = {
-  src: "/images/hero-masato.jpg",
-  alt: "Masato de arroz casero La Provincia de Vélez servido en jarra y vasos artesanales",
+  src: "/images/hero-plaza.webp",
+  alt: "Garrafas, botellas y mantecadas de masato de arroz La Provincia de Vélez frente a la iglesia de Vélez, Santander",
 } as const;
 
 export const FLAVOR_CARDS = [
   {
     id: "arroz-solo",
     title: "De Arroz Solo",
-    text: "La receta clásica de siempre: cremoso, suave, aromático y con el punto exacto de dulzor tradicional.",
+    text: "La receta clásica de siempre: masato de arroz cremoso, suave, aromático y con el punto exacto de dulzor tradicional.",
     image: {
-      src: "/images/sabor-arroz-solo.jpg",
-      alt: "Masato de Arroz Solo La Provincia de Vélez",
+      src: "/images/sabor-arroz-solo.webp",
+      alt: "Vaso de masato de arroz solo con canela, arroz y botella personal La Provincia de Vélez",
     },
   },
   {
     id: "arroz-con-pina",
     title: "De Arroz con Piña",
-    text: "El toque frutal favorito: arroz artesanal infusionado con piña natural para un sabor vibrante y refrescante.",
+    text: "El toque frutal favorito: masato de arroz artesanal infusionado con piña natural para un sabor vibrante y refrescante.",
     image: {
-      src: "/images/sabor-arroz-pina.jpg",
-      alt: "Masato de Arroz con Piña La Provincia de Vélez",
+      src: "/images/sabor-arroz-pina.webp",
+      alt: "Vaso de masato de arroz con piña natural y trozos de piña La Provincia de Vélez",
     },
   },
 ] as const;
 
+export const BANNER = {
+  title: "Tradición que nos une, sabor que nos representa.",
+  text: "Masato de arroz artesanal en 5 presentaciones desde $4.000 y mantecadas por encargo. Arma tu pedido aquí y envíalo por WhatsApp.",
+  images: [
+    {
+      src: "/images/banner-arroz-solo.webp",
+      alt: "Garrafas y botellas de masato de arroz artesanal La Provincia de Vélez",
+    },
+    {
+      src: "/images/banner-arroz-pina.webp",
+      alt: "Masato de arroz con piña La Provincia de Vélez con piña natural",
+    },
+  ],
+} as const;
+
 export const MANTECADA_IMAGE = {
-  src: "/images/mantecadas.jpg",
-  alt: "Mantecadas artesanales por encargo La Provincia de Vélez",
+  src: "/images/mantecadas.webp",
+  alt: "Mantecadas artesanales por encargo de La Provincia de Vélez recién horneadas y rebanadas",
 } as const;
 
 export type NutritionFact = {

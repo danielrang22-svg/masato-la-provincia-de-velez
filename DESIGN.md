@@ -47,4 +47,5 @@
 - Titulares en Fraunces con `text-balance`; textos de apoyo en Lato `on-surface-variant`.
 - Iconografía: `lucide-react`, trazo consistente, `aria-hidden` en iconos decorativos.
 - No usar degradados, glassmorphism ni emojis como iconos.
-- Fotos del producto en proporción 4:3 con `object-cover rounded-lg`.
+- **Fotos**: tarjetas de producto con foto cuadrada (`aspect-square rounded-md`); hero en marco 16:11 (`rounded-lg`); sabores en 4:3; mantecadas en cuadrado; banner con 2 fotos cuadradas (`rounded-lg` + borde `gold-accent/40`).
+- **Banner promocional**: sección `bg-primary` (vino) con titular crema Fraunces, texto `on-primary/85`, botón claro (`bg-surface text-primary`) + botón WhatsApp; foco visible en `gold-accent`.

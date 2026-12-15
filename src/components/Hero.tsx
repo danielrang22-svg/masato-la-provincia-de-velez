@@ -108,11 +108,11 @@ export function Hero() {
             <Image
               src={asset(HERO_IMAGE.src)}
               alt={HERO_IMAGE.alt}
-              width={1024}
-              height={768}
+              width={1600}
+              height={1100}
               priority
               sizes="(min-width: 1024px) 460px, (min-width: 640px) 640px, 100vw"
-              className="aspect-[4/3] w-full rounded-lg object-cover"
+              className="aspect-[16/11] w-full rounded-lg object-cover"
             />
             <div className="flex items-center justify-between gap-gutter-sm px-gutter-md py-gutter-md">
               <div>

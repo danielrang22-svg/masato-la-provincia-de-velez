@@ -51,8 +51,17 @@ describe("shop flow", () => {
       screen.queryByRole("button", { name: /Ver pedido/ }),
     ).not.toBeInTheDocument();
 
+    const card5l = productCard("Garrafa 5 Litros");
+    const photo = within(card5l).getByRole("img", {
+      name: "Garrafa de masato de arroz La Provincia de Vélez de 5 litros",
+    });
+    // next/image may wrap the path in /_next/image?url=... under Vitest.
+    expect(
+      decodeURIComponent(photo.getAttribute("src") ?? ""),
+    ).toContain("/images/productos/garrafa-5l.webp");
+
     await user.click(
-      within(productCard("Garrafa 5 Litros")).getByRole("button", {
+      within(card5l).getByRole("button", {
         name: "Agregar al carrito",
       }),
     );

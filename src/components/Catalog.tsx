@@ -1,8 +1,10 @@
 "use client";
 
 import { useState } from "react";
+import Image from "next/image";
 import { ShoppingCart } from "lucide-react";
 import { FLAVORS, PRODUCTS, type Flavor } from "@/data/products";
+import { asset } from "@/lib/asset";
 import { formatCOP } from "@/lib/format";
 import { useStore } from "./StoreProvider";
 
@@ -51,6 +53,14 @@ export function Catalog() {
                 className="flex h-full flex-col justify-between gap-gutter-md rounded-lg border border-outline-variant bg-surface-container-lowest p-gutter-lg shadow-sm"
               >
                 <div className="flex flex-col gap-gutter-md">
+                  <Image
+                    src={asset(product.image.src)}
+                    alt={product.image.alt}
+                    width={800}
+                    height={800}
+                    sizes="(min-width: 1024px) 350px, (min-width: 640px) 45vw, 92vw"
+                    className="aspect-square w-full rounded-md object-cover"
+                  />
                   <header className="flex items-start justify-between gap-gutter-sm">
                     <div>
                       <h3 className="font-title text-title-lg text-on-surface">

@@ -21,10 +21,10 @@ export function Mantecadas() {
             <Image
               src={asset(MANTECADA_IMAGE.src)}
               alt={MANTECADA_IMAGE.alt}
-              width={1024}
-              height={768}
+              width={1000}
+              height={1000}
               sizes="(min-width: 1024px) 440px, 100vw"
-              className="aspect-[4/3] w-full rounded-lg object-cover"
+              className="aspect-square w-full rounded-lg object-cover"
             />
           </div>
 
