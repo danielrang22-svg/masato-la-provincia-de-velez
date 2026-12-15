@@ -1,4 +1,4 @@
-:HL["/masato-la-provincia-de-velez/_next/static/chunks/3u--04jymh0u9.css","style"]
+:HL["/masato-la-provincia-de-velez/_next/static/chunks/2m9wezb858ofr.css","style"]
 2:[["children",{"s":"__PAGE__","h":160}]]
 1:[["children",{"s":"/_not-found","h":96,"c":"$Q2"}]]
-0:{"b":"ObaYkhTKSd_nhV1e3hXFR","t":{"t":{"s":"","h":80,"c":"$Q1"}}}
+0:{"b":"szlySaYJ-Mc0KgyHrXPaX","t":{"t":{"s":"","h":80,"c":"$Q1"}}}
