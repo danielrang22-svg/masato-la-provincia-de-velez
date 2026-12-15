@@ -28,3 +28,5 @@
 | 2026-12-14 | Los links de imágenes del mockup Stitch (`lh3.googleusercontent.com/aida/...`) caducan y redirigen a login de Google | Descargar assets al repo siempre; para este proyecto se generaron 4 placeholders ilustrativos |
 | 2026-12-14 | `generate_image` del harness falló ("Invalid credential") | Fallback: `image.pollinations.ai` (modelo gratuito, límite 1 img/45 s, marca de agua abajo → recortar) + `sharp` |
 | 2026-12-14 | Para elegir keywords con datos reales sin Ahrefs/SEMrush: `https://suggestqueries.google.com/complete/search?client=firefox&hl=es&gl=co&q=<prefijo>` (autocompletado de Google Colombia, gratis y sin key) | "masato de arroz y piña" salió #4 en "masato"; se usa en title, H1, description y keywords |
+
+| 2026-12-14 | Pruebas E2E sin descargar navegador: `@playwright/test` con `channel: "chrome"` (Chrome del sistema) contra `out/` servido por `scripts/serve-out.mjs` | Cobertura real de multi-producto, totales, localStorage, WhatsApp y móvil; las imágenes `loading="lazy"` exigen hacer scroll antes de verificar `naturalWidth` |
