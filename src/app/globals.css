@@ -1,0 +1,180 @@
+@import "tailwindcss";
+
+/*
+ * Design tokens taken 1:1 from the approved Stitch mockup
+ * (Downloads/stitch_la_provincia_de_v_lez_store/code.html).
+ */
+@theme {
+  /* Brand colours */
+  --color-gold-accent: #e49d32;
+  --color-whatsapp: #1b7a3d;
+  --color-on-whatsapp: #ffffff;
+
+  --color-primary: #780009;
+  --color-on-primary: #ffffff;
+  --color-primary-container: #9b1b1b;
+  --color-on-primary-container: #ffffff;
+  --color-secondary: #655f3e;
+  --color-on-secondary: #ffffff;
+  --color-secondary-container: #e9e0b7;
+  --color-on-secondary-container: #353114;
+  --color-tertiary: #513200;
+  --color-on-tertiary: #ffffff;
+  --color-tertiary-container: #6f4700;
+  --color-on-tertiary-container: #feb347;
+  --color-error: #ba1a1a;
+  --color-on-error: #ffffff;
+  --color-error-container: #ffdad6;
+  --color-on-error-container: #93000a;
+
+  /* Surfaces */
+  --color-background: #fff9ea;
+  --color-on-background: #201c03;
+  --color-surface: #fff9ea;
+  --color-surface-dim: #e3dbb2;
+  --color-surface-bright: #fff9ea;
+  --color-surface-container-lowest: #ffffff;
+  --color-surface-container-low: #fdf4ca;
+  --color-surface-container: #f7eec4;
+  --color-surface-container-high: #f2e9bf;
+  --color-surface-container-highest: #ece3ba;
+  --color-on-surface: #201c03;
+  --color-on-surface-variant: #59413e;
+  --color-surface-variant: #fedad6;
+  --color-outline: #8d706d;
+  --color-outline-variant: #e1bfbb;
+  --color-inverse-surface: #353114;
+  --color-inverse-on-surface: #faf1c7;
+  --color-inverse-primary: #ffb4ac;
+  --color-scrim: #000000;
+
+  /* Typography */
+  --font-display: var(--font-fraunces), ui-serif, Georgia, "Times New Roman", serif;
+  --font-headline: var(--font-fraunces), ui-serif, Georgia, "Times New Roman", serif;
+  --font-title: var(--font-fraunces), ui-serif, Georgia, "Times New Roman", serif;
+  --font-body: var(--font-lato), ui-sans-serif, system-ui, -apple-system, "Segoe UI", sans-serif;
+  --font-label: var(--font-lato), ui-sans-serif, system-ui, -apple-system, "Segoe UI", sans-serif;
+  --font-mono: var(--font-source-code-pro), ui-monospace, "SFMono-Regular", Menlo, Consolas, monospace;
+
+  --text-display-lg: 52px;
+  --text-display-lg--line-height: 58px;
+  --text-display-lg--letter-spacing: -0.5px;
+  --text-display-lg--font-weight: 800;
+
+  --text-display-lg-mobile: 32px;
+  --text-display-lg-mobile--line-height: 38px;
+  --text-display-lg-mobile--letter-spacing: -0.25px;
+  --text-display-lg-mobile--font-weight: 800;
+
+  --text-headline-lg: 36px;
+  --text-headline-lg--line-height: 42px;
+  --text-headline-lg--letter-spacing: -0.25px;
+  --text-headline-lg--font-weight: 700;
+
+  --text-headline-lg-mobile: 26px;
+  --text-headline-lg-mobile--line-height: 32px;
+  --text-headline-lg-mobile--letter-spacing: -0.15px;
+  --text-headline-lg-mobile--font-weight: 700;
+
+  --text-headline-md: 24px;
+  --text-headline-md--line-height: 30px;
+  --text-headline-md--font-weight: 700;
+
+  --text-title-lg: 20px;
+  --text-title-lg--line-height: 26px;
+  --text-title-lg--font-weight: 700;
+
+  --text-title-md: 16px;
+  --text-title-md--line-height: 22px;
+  --text-title-md--letter-spacing: 0.1px;
+  --text-title-md--font-weight: 700;
+
+  --text-body-lg: 18px;
+  --text-body-lg--line-height: 28px;
+
+  --text-body-md: 15px;
+  --text-body-md--line-height: 22px;
+
+  --text-body-sm: 13px;
+  --text-body-sm--line-height: 18px;
+  --text-body-sm--letter-spacing: 0.1px;
+
+  --text-label-lg: 14px;
+  --text-label-lg--line-height: 20px;
+  --text-label-lg--letter-spacing: 0.2px;
+  --text-label-lg--font-weight: 700;
+
+  --text-label-sm: 12px;
+  --text-label-sm--line-height: 16px;
+  --text-label-sm--letter-spacing: 0.4px;
+  --text-label-sm--font-weight: 700;
+
+  --text-mono-md: 14px;
+  --text-mono-md--line-height: 20px;
+  --text-mono-md--font-weight: 600;
+
+  /* Shape */
+  --radius-sm: 6px;
+  --radius-base: 10px;
+  --radius-md: 12px;
+  --radius-lg: 16px;
+  --radius-xl: 24px;
+
+  /* Rhythm */
+  --spacing-gutter-xs: 4px;
+  --spacing-gutter-sm: 8px;
+  --spacing-gutter-md: 16px;
+  --spacing-gutter-lg: 24px;
+  --spacing-gutter-xl: 32px;
+  --spacing-section: 64px;
+  --spacing-page-margin: 24px;
+}
+
+@layer base {
+  html {
+    scroll-behavior: smooth;
+    scroll-padding-top: 5.5rem;
+  }
+
+  body {
+    background-color: var(--color-surface);
+    color: var(--color-on-surface);
+    font-family: var(--font-body);
+  }
+
+  ::selection {
+    background-color: var(--color-primary);
+    color: var(--color-on-primary);
+  }
+
+  :where(a, button, [tabindex]):focus-visible {
+    outline: 2px solid var(--color-primary);
+    outline-offset: 2px;
+  }
+
+  dialog:focus-visible {
+    outline: none;
+  }
+
+  dialog::backdrop {
+    background-color: rgb(0 0 0 / 0.5);
+  }
+
+  input::placeholder {
+    color: var(--color-on-surface-variant);
+    opacity: 1;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  html {
+    scroll-behavior: auto;
+  }
+
+  *,
+  *::before,
+  *::after {
+    animation-duration: 0.01ms !important;
+    transition-duration: 0.01ms !important;
+  }
+}
