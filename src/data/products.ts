@@ -75,10 +75,12 @@ export const PRODUCTS: readonly Product[] = [
 
 export const MANTECADA_ORDER = {
   id: "mantecada-encargo",
-  name: "Mantecada Artesanal",
+  name: "Mantecada Completa",
   flavor: "Por encargo",
-  price: 0,
+  price: 22000,
 } as const;
+
+export const MANTECADA_NOTE = "Rinde aproximadamente 8 porciones";
 
 export const HERO_IMAGE = {
   src: "/images/hero-plaza.webp",

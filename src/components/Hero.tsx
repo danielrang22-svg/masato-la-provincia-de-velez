@@ -44,7 +44,7 @@ export function Hero() {
           </div>
 
           <h1 className="text-balance font-display text-display-lg-mobile text-on-surface md:text-display-lg">
-            Masato de arroz casero, hecho con amor y tradición.
+            Masato de arroz y piña casero, hecho con amor y tradición.
           </h1>
 
           <p className="max-w-prose text-pretty font-body text-body-lg text-on-surface-variant">

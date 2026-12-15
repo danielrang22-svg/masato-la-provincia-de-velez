@@ -39,9 +39,9 @@ public/og-image.png  tarjeta Open Graph 1200x630
 
 - Catálogo de 5 presentaciones, cada una con su foto real, selector de sabor y carrito persistente (`localStorage`, clave `lpv_cart`).
 - Banner promocional en vino con las fotos de las presentaciones, titular de marca y CTA a catálogo/WhatsApp.
-- Mantecadas "por encargo" se agregan al pedido como **Por cotizar**.
+- Mantecadas "por encargo": **Mantecada Completa $22.000** (rinde aproximadamente 8 porciones), se agrega al carrito con su precio y suma al subtotal.
 - El botón **Pedir por WhatsApp** arma el resumen (productos, cantidades, subtotal, nombre, barrio/dirección y notas) y abre `wa.me/573112473650`.
-- SEO: title y meta description orientados a "masato de arroz" + 18 palabras clave, Open Graph/Twitter con `og-image.png` 1200×630, canonical, `sitemap.xml`, `robots.txt`, manifest y JSON-LD (`Bakery` con dirección Vélez, Santander + `WebSite` + ofertas de masato y mantecadas).
+- SEO: title "Masato de arroz y piña artesanal | La Provincia de Vélez" y description orientados a la búsqueda principal + 21 palabras clave tomadas del autocompletado de Google Colombia, Open Graph/Twitter con `og-image.png` 1200×630, canonical, `sitemap.xml`, `robots.txt`, manifest y JSON-LD (`Bakery` con dirección Vélez, Santander + `WebSite` + ofertas de masato y mantecadas).
 - Accesible: `<dialog>` nativo para el carrito, foco visible, etiquetas `aria`, `prefers-reduced-motion`; solo la foto del hero carga con prioridad, las demás con `loading="lazy"`.
 
 ## Cambiar precios, productos o el número de WhatsApp
@@ -65,7 +65,6 @@ Para cambiar una foto: reemplaza el archivo con el mismo nombre (cuadradas 800×
 ## Pendientes de contenido (para la prima)
 
 - Validar la tabla nutricional del mockup (tiene datos inconsistentes: p. ej. grasa saturada 9 g con grasa total 0 g).
-- Precio de las mantecadas (hoy "Por cotizar").
 - Algunas etiquetas de las fotos traen pequeños errores de texto propios de IA ("La Provicia de…"): regenerar las fotos si se quiere corregir.
 - Dominio propio: cuando exista, cambiar `REPO_BASE_PATH` en `next.config.ts` / `src/lib/asset.ts` y `SITE.productionUrl` en `src/data/site.ts`.
 

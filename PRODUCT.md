@@ -15,8 +15,9 @@
 ## Hechos del producto (fuente: mockup y confirmación del usuario)
 - WhatsApp: 311 247 3650 (+57 311 247 3650).
 - Productos: Garrafa 5 L $35.000 · Garrafa 3 L $20.000 · Botella 2 L $12.000 · Botella 1 L $8.000 · Personal 250 ml $4.000.
+- Nota: la lista de precios oficial dice "Botella 1,75 L $12.000" mientras el catálogo usa "Botella 2 Litros $12.000" (la botella de la foto dice 2 L). Pendiente confirmar con la dueña.
 - Sabores: Arroz Solo y Arroz con Piña.
-- Mantecadas: solo por encargo, precio "Por cotizar".
+- Mantecadas: solo por encargo, **Mantecada Completa $22.000** (rinde aproximadamente 8 porciones). Datos tomados de la lista de precios oficial enviada por el usuario.
 - Pedido: se arma en el carrito y se envía como mensaje prellenado a WhatsApp. No hay pagos en línea ni base de datos.
 
 ## Accesibilidad e inclusión

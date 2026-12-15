@@ -17,9 +17,11 @@
 | 11 | Fotos reales del producto (10 imágenes Gemini → 11 WebP optimizados en `public/images/`) en tarjetas, hero, sabores, mantecadas y OG | ✅ |
 | 12 | Banner promocional (`Banner.tsx`) entre Sabores y Catálogo con las 2 fotos de line-up | ✅ |
 | 13 | SEO on-page: title/description con palabra clave, 18 keywords, JSON-LD `Bakery` + `WebSite` + `PreOrder`, alt texts y geo meta | ✅ |
+| 14 | Precio de mantecada ($22.000, Mantecada Completa, rinde ~8 porciones) en datos, UI, JSON-LD y tests | ✅ |
+| 15 | Title/H1/description/keywords con "masato de arroz y piña" según autocompletado real de Google Colombia | ✅ |
 
 ## Pendientes (requieren material de la prima)
 - [ ] Validar tabla nutricional del mockup (datos inconsistentes: grasa saturada 9 g vs grasa total 0 g).
-- [ ] Precio de mantecadas (hoy "Por cotizar").
+- [ ] Confirmar nombre de la botella de $12.000: la lista oficial dice "Botella 1,75 L" y el catálogo dice "Botella 2 Litros".
 - [ ] Regenerar fotos con etiquetas sin errores de texto de IA (opcional).
 - [ ] Dominio propio + Google Search Console / Google Business Profile.

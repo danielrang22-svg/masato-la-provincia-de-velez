@@ -1,4 +1,4 @@
-import { PRODUCTS } from "@/data/products";
+import { MANTECADA_NOTE, MANTECADA_ORDER, PRODUCTS } from "@/data/products";
 import { SITE, SITE_URL } from "@/data/site";
 
 const prices = PRODUCTS.map((product) => product.price);
@@ -50,12 +50,13 @@ export const STRUCTURED_DATA = [
         "@type": "Offer",
         itemOffered: {
           "@type": "Product",
-          name: "Mantecadas artesanales por encargo La Provincia de Vélez",
-          description:
-            "Mantecadas horneadas bajo pedido con receta casera tradicional, ideales para Navidad, novenas y celebraciones en familia.",
+          name: "Mantecada Completa artesanal por encargo La Provincia de Vélez",
+          description: `Mantecada horneada bajo pedido con receta casera tradicional. ${MANTECADA_NOTE}, ideal para Navidad, novenas y celebraciones en familia.`,
           image: [`${SITE_URL}/images/mantecadas.webp`],
           brand: { "@type": "Brand", name: SITE.brandName },
         },
+        price: MANTECADA_ORDER.price,
+        priceCurrency: SITE.currency,
         availability: "https://schema.org/PreOrder",
         url: `${SITE_URL}/#mantecadas`,
       },
