@@ -1,4 +1,5 @@
 # PLAN_DE_TRABAJO — Masato La Provincia de Vélez
+Actualizado: 2026-12-17 12:48 | Sesión: normalizacion-v1-25
 
 ## Hecho
 | # | Tarea | Estado |
@@ -30,3 +31,8 @@
 - [ ] Regenerar fotos con etiquetas sin errores de texto de IA (opcional).
 - [ ] Editar registros DNS en Hostinger (ver `DOMINIO.md` §1) y medir producción en el dominio nuevo.
 - [ ] Google Search Console + Google Business Profile.
+
+## Bitácora de cambios
+| Fecha | Sesión | Cambio / ajuste | Tareas afectadas |
+|---|---|---|---|
+| 2026-12-17 12:48 | normalizacion-v1-25 | Normalización V1.25: plan alineado con regla global (actualización obligatoria por sesión) | — |
