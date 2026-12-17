@@ -9,8 +9,8 @@ export const SITE = {
   currency: "COP",
   whatsappNumber: "573112473650",
   whatsappDisplay: "311 247 3650",
-  productionUrl:
-    "https://danielrang22-svg.github.io/masato-la-provincia-de-velez",
+  productionUrl: "https://provinciadevelez.com",
+  customDomain: "provinciadevelez.com",
   locality: "Vélez",
   region: "Santander",
   country: "CO",

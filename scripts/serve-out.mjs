@@ -1,4 +1,5 @@
-// Minimal static server for the exported site (out/) under its GitHub Pages base path.
+// Minimal static server for the exported site (out/) at the root of
+// http://localhost:4173, mirroring the custom-domain production URL.
 // Used by the Playwright E2E suite: `node scripts/serve-out.mjs`.
 import { createReadStream, existsSync, statSync } from "node:fs";
 import { createServer } from "node:http";
@@ -6,7 +7,6 @@ import { dirname, extname, join } from "node:path";
 import { fileURLToPath } from "node:url";
 
 const root = join(dirname(fileURLToPath(import.meta.url)), "..", "out");
-const BASE = "/masato-la-provincia-de-velez";
 const PORT = Number(process.env.PORT ?? 4173);
 
 const TYPES = {
@@ -28,12 +28,7 @@ const TYPES = {
 
 createServer((req, res) => {
   const urlPath = decodeURIComponent((req.url ?? "/").split("?")[0] ?? "/");
-  if (!urlPath.startsWith(BASE)) {
-    res.writeHead(404, { "content-type": "text/plain" });
-    res.end("not under base path");
-    return;
-  }
-  let rel = urlPath.slice(BASE.length);
+  let rel = urlPath;
   if (rel === "" || rel === "/") rel = "/index.html";
   let file = join(root, rel);
   if (existsSync(file) && statSync(file).isDirectory()) {
@@ -49,5 +44,5 @@ createServer((req, res) => {
   });
   createReadStream(file).pipe(res);
 }).listen(PORT, () => {
-  console.log(`serving ${root} at http://localhost:${PORT}${BASE}/`);
+  console.log(`serving ${root} at http://localhost:${PORT}/`);
 });

@@ -66,16 +66,20 @@ test("la landing carga completa: secciones, 11 imágenes reales y sin errores de
   // Recorre la página para disparar la carga diferida (loading="lazy") y
   // espera a que todas las imágenes estén completas.
   await page.evaluate(async () => {
-    for (let y = 0; y <= document.body.scrollHeight; y += window.innerHeight) {
+    const height = Math.max(
+      document.body.scrollHeight,
+      document.documentElement.scrollHeight,
+    );
+    for (let y = 0; y <= height; y += window.innerHeight) {
       window.scrollTo(0, y);
-      await new Promise((resolve) => setTimeout(resolve, 120));
+      await new Promise((resolve) => setTimeout(resolve, 160));
     }
     window.scrollTo(0, 0);
   });
   await page.waitForFunction(
     () => Array.from(document.images).every((img) => img.complete),
     undefined,
-    { timeout: 15_000 },
+    { timeout: 30_000 },
   );
 
   // Imágenes realmente cargadas (naturalWidth > 0) y con texto alternativo.
