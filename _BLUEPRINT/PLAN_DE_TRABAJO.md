@@ -22,6 +22,7 @@
 | 16 | Pruebas completas: 8 tests de integración en `full-order.test.tsx` (38 Vitest en total) + 5 E2E Playwright en Chrome real (`e2e/shop.spec.ts`) + `npm run check:full` | ✅ |
 | 17 | Dominio propio `provinciadevelez.com` (Hostinger): CNAME, basePath raíz, canonical/sitemap/OG con el dominio nuevo, Pages custom domain + HTTPS, `DOMINIO.md` | ✅ activo y verificado (HTTPS 200, cert Let's Encrypt, www/http → 301) |
 | 18 | Rendimiento §16 antes/después en producción (3 corridas por viewport) | ✅ desktop 1076 KB · 26 req; móvil 600 KB · 19 req (sin delta) |
+| 19 | SEO local Bogotá: title/description, 10 keywords locales, JSON-LD address/areaServed Bogotá, geo meta CO-DC y texto visible en hero/footer | ✅ |
 
 ## Pendientes (requieren material de la prima)
 - [ ] Validar tabla nutricional del mockup (datos inconsistentes: grasa saturada 9 g vs grasa total 0 g).
