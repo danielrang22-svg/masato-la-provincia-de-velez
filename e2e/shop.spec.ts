@@ -58,7 +58,7 @@ test("la landing carga completa: secciones, 11 imágenes reales y sin errores de
   });
 
   await page.goto("./");
-  await expect(page).toHaveTitle(/^Masato de arroz y piña artesanal/);
+  await expect(page).toHaveTitle(/^Masato de arroz y piña en Bogotá/);
   await expect(
     page.getByRole("heading", { level: 1, name: /Masato de arroz y piña casero/ }),
   ).toBeVisible();

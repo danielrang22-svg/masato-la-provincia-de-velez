@@ -57,7 +57,8 @@ export function Hero() {
             <strong className="font-bold text-on-surface">
               Arroz con Piña
             </strong>
-            . Arma tu pedido aquí y envíalo directo a nuestro WhatsApp.
+            . Arma tu pedido aquí y envíalo directo a nuestro WhatsApp. Pedidos
+            en Bogotá.
           </p>
 
           <div className="flex flex-wrap items-center gap-gutter-md">
