@@ -61,10 +61,17 @@ describe("SEO on-page", () => {
     expect(SITE.description.length).toBeLessThanOrEqual(160);
     expect(SITE.description).toContain("WhatsApp");
     expect(SITE.description.toLowerCase()).toContain("masato de arroz y piña");
+    expect(SITE.description).toContain("Bogotá");
   });
 
-  it("las palabras clave cubren las búsquedas reales de masato y mantecadas", () => {
-    const keywords = SITE.keywords.join(" | ");
+  it("declara la ubicación en Bogotá para SEO local", () => {
+    expect(SITE.title).toContain("Bogotá");
+    expect(SITE.locality).toBe("Bogotá");
+    expect(SITE.region).toBe("Bogotá D.C.");
+  });
+
+  it("las palabras clave cubren las búsquedas reales de masato, mantecadas y Bogotá", () => {
+    const keywords = SITE.keywords.join(" | ").toLowerCase();
     for (const term of [
       "masato de arroz",
       "masato de arroz y piña",
@@ -75,6 +82,11 @@ describe("SEO on-page", () => {
       "masato a domicilio",
       "mantecadas por encargo",
       "mantecada completa",
+      "masato de arroz bogota",
+      "donde comprar masato de arroz en bogota",
+      "masato a domicilio bogotá",
+      "masato venta bogota",
+      "mantecadas bogota",
     ]) {
       expect(keywords).toContain(term);
     }

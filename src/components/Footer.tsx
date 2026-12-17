@@ -16,6 +16,9 @@ export function Footer() {
           <p className="font-body text-body-md text-inverse-on-surface/80">
             Masato de arroz casero, hecho con amor y tradición.
           </p>
+          <p className="font-body text-body-sm text-inverse-on-surface/80">
+            {SITE.locality}, Colombia · Pedidos por WhatsApp
+          </p>
         </div>
         <div className="flex flex-wrap items-center gap-gutter-md">
           <a

@@ -24,7 +24,11 @@ export const STRUCTURED_DATA = [
       addressRegion: SITE.region,
       addressCountry: SITE.country,
     },
-    areaServed: `${SITE.locality}, ${SITE.region}`,
+    areaServed: {
+      "@type": "City",
+      name: SITE.locality,
+      containedInPlace: { "@type": "AdministrativeArea", name: SITE.region },
+    },
     makesOffer: [
       {
         "@type": "Offer",

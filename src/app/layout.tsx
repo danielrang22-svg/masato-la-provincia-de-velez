@@ -29,7 +29,7 @@ const OG_IMAGE = {
   url: `${SITE_URL}/og-image.png`,
   width: 1200,
   height: 630,
-  alt: "Masato de arroz casero La Provincia de Vélez en 5 presentaciones desde $4.000",
+  alt: "Masato de arroz y piña casero en Bogotá, La Provincia de Vélez, desde $4.000",
 };
 
 export const metadata: Metadata = {
@@ -43,8 +43,8 @@ export const metadata: Metadata = {
   publisher: SITE.name,
   alternates: { canonical: `${SITE_URL}/` },
   other: {
-    "geo.region": "CO-SAN",
-    "geo.placename": "Vélez, Santander",
+    "geo.region": "CO-DC",
+    "geo.placename": "Bogotá",
   },
   openGraph: {
     type: "website",
