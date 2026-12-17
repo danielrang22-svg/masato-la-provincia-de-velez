@@ -26,6 +26,13 @@ Notas:
 - No cambies los nameservers ni los registros MX/TXT (correo).
 - Si la zona trae `AAAA` para `@` apuntando a Hostinger (`2a02:...`), elimínalos.
 
+### Estado aplicado (2026-12-17)
+
+- El usuario configuró los **4 registros A** en `@` + `CNAME www` → `danielrang22-svg.github.io` (Hostinger también soporta `ALIAS @` como alternativa de una sola fila).
+- Certificado Let's Encrypt **emitido** (`provinciadevelez.com` + `www.provinciadevelez.com`, vence 2027-03-16) y `https_enforced: true`.
+- Verificado: `https://provinciadevelez.com/` 200, `https://www.…` 301 al apex, `http://…` 301 a `https://`.
+- **Si el certificado tarda:** `PUT /repos/{owner}/{repo}/pages` con **solo** `{"cname":"provinciadevelez.com"}` fuerza la reemisión (el toggle deja ~1–3 min de 404 "There isn't a GitHub Pages site here", avisar antes). No enviar `https_enforced` ni `source` en ese PUT: responde 404 "certificate does not exist yet". Cuando el certificado esté `approved`, hacer `PUT {"https_enforced": true}`.
+
 ## 2. Qué ya quedó configurado del lado del sitio
 
 - `public/CNAME` con `provinciadevelez.com` (se copia a `out/CNAME` en cada build y viaja a la rama `gh-pages`).
@@ -53,7 +60,7 @@ Cuando DNS propaga puede tardar por el TTL cacheado del registro de parqueo; si 
 
 ## 4. Pendientes después de que el dominio resuelva
 
-1. Medir bytes/peticiones en producción sobre `https://provinciadevelez.com` (regla §16) y registrarlo en `_SESIONES`.
+1. ~~Medir bytes/peticiones en producción sobre `https://provinciadevelez.com`~~ ✅ Hecho (2026-12-17): desktop 1440×900 **1076 KB · 26 req**; móvil 390×844 **600 KB · 19 req**; igual al baseline, registrado en `_SESIONES/2026-12-17_0000_dominio-provinciadevelez.md`.
 2. Google Search Console: verificar propiedad por registro TXT/DNS y enviar `sitemap.xml`.
 3. Google Business Profile de la prima con el sitio nuevo.
 

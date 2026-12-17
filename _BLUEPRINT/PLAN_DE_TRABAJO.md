@@ -20,7 +20,8 @@
 | 14 | Precio de mantecada ($22.000, Mantecada Completa, rinde ~8 porciones) en datos, UI, JSON-LD y tests | ✅ |
 | 15 | Title/H1/description/keywords con "masato de arroz y piña" según autocompletado real de Google Colombia | ✅ |
 | 16 | Pruebas completas: 8 tests de integración en `full-order.test.tsx` (38 Vitest en total) + 5 E2E Playwright en Chrome real (`e2e/shop.spec.ts`) + `npm run check:full` | ✅ |
-| 17 | Dominio propio `provinciadevelez.com` (Hostinger): CNAME, basePath raíz, canonical/sitemap/OG con el dominio nuevo, Pages custom domain + HTTPS, `DOMINIO.md` | ✅ (pendiente propagación DNS de Hostinger) |
+| 17 | Dominio propio `provinciadevelez.com` (Hostinger): CNAME, basePath raíz, canonical/sitemap/OG con el dominio nuevo, Pages custom domain + HTTPS, `DOMINIO.md` | ✅ activo y verificado (HTTPS 200, cert Let's Encrypt, www/http → 301) |
+| 18 | Rendimiento §16 antes/después en producción (3 corridas por viewport) | ✅ desktop 1076 KB · 26 req; móvil 600 KB · 19 req (sin delta) |
 
 ## Pendientes (requieren material de la prima)
 - [ ] Validar tabla nutricional del mockup (datos inconsistentes: grasa saturada 9 g vs grasa total 0 g).
