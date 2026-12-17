@@ -2,8 +2,10 @@
 
 Landing de pedidos por WhatsApp para **Masato La Provincia de Vélez**: masato de arroz artesanal (Arroz Solo / Arroz con Piña) en 5 presentaciones y mantecadas por encargo.
 
-- **Producción:** https://danielrang22-svg.github.io/masato-la-provincia-de-velez/
+- **Producción:** https://provinciadevelez.com (dominio propio en Hostinger; ver `DOMINIO.md`)
+- **URL histórica de GitHub Pages:** https://danielrang22-svg.github.io/masato-la-provincia-de-velez/ (redirige al dominio propio)
 - **Repositorio:** https://github.com/danielrang22-svg/masato-la-provincia-de-velez
+- **Dominio:** provinciadevelez.com (Hostinger) → GitHub Pages rama `gh-pages` con `public/CNAME`.
 - **Diseño base:** mockup Stitch `Downloads/stitch_la_provincia_de_v_lez_store/code.html` (tokens, copys y estructura replicados 1:1).
 
 ## Stack
@@ -23,7 +25,7 @@ npm run check        # lint + typecheck + tests (Vitest) + build (gate obligator
 npm run test:e2e     # pruebas E2E en Chrome real sobre out/ (Playwright)
 npm run check:full   # check + test:e2e (gate completo)
 npm run build        # exportación estática en out/ (con basePath de GitHub Pages)
-npm run deploy       # publica out/ en la rama gh-pages
+npm run deploy       # publica out/ (incluye CNAME) en la rama gh-pages; el sitio queda en la raíz de https://provinciadevelez.com (rollback a subruta: ver DOMINIO.md §5)
 ```
 
 ## Pruebas
@@ -76,7 +78,7 @@ Para cambiar una foto: reemplaza el archivo con el mismo nombre (cuadradas 800×
 
 - Validar la tabla nutricional del mockup (tiene datos inconsistentes: p. ej. grasa saturada 9 g con grasa total 0 g).
 - Algunas etiquetas de las fotos traen pequeños errores de texto propios de IA ("La Provicia de…"): regenerar las fotos si se quiere corregir.
-- Dominio propio: cuando exista, cambiar `REPO_BASE_PATH` en `next.config.ts` / `src/lib/asset.ts` y `SITE.productionUrl` en `src/data/site.ts`.
+- Google Search Console + Google Business Profile con el dominio nuevo (ver `DOMINIO.md`).
 
 ## Deploy
 

@@ -1,7 +1,7 @@
-<!-- GENERADO desde la guia maestra Vibe Forge V1.20 | No editar a mano | Regenerar: sync-reglas-proyecto.ps1 -->
-# GUÍA RESUMEN — Vibe Forge V1.20
+<!-- GENERADO desde la guia maestra Vibe Forge V1.23 | No editar a mano | Regenerar: sync-reglas-proyecto.ps1 -->
+# GUÍA RESUMEN — Vibe Forge V1.23
 
-> Versión completa y fuente de verdad: `Guia Programacion de Proyectos.md` (V1.20).
+> Versión completa y fuente de verdad: `Guia Programacion de Proyectos.md` (V1.23).
 > Este resumen es para trabajar sin quemar contexto (§0.21). Ante duda o conflicto, manda la guía.
 
 ## Identidad y stack
@@ -14,16 +14,18 @@
 1. **Contexto antes de código:** `AGENTS.md` + `_SESIONES/00_ESTADO_ACTUAL.md` + blueprint. Declarar: *Contexto recuperado / Voy a / No tocaré*.
 2. **Código limpio:** sin `any`, sin `console.log`, sin TODOs sin resolver, sin secretos hardcodeados.
 3. **Seguridad:** Zod en todo input externo; auth 401; autorización 403; rate limiting; webhooks con HMAC-SHA256; RLS si es Supabase.
-4. **Feedback Loop (§4.13):** se ejecuta **siempre** en cada cambio. `npm run check` (lint + typecheck + tests + build) + detector si hay UI + SEO si es web + E2E antes de release. Máximo 3 iteraciones; evidencia en PR y `_SESIONES`.
+4. **Feedback Loop (§4.13):** se ejecuta **siempre** en cada cambio. `npm run check` (lint + typecheck + tests + build) + detector si hay UI + SEO si es web + E2E antes de release + rendimiento §4.14 (si es página/web app: bytes antes/después). Máximo 3 iteraciones; evidencia en PR y `_SESIONES`.
 5. **Autoaprendizaje (§0.20):** todo error o mejora deja regla + test/verificación antes de cerrar. Si se repite dos veces, el fallo es de la guía.
 6. **Sesiones (§0.12):** al cerrar, archivo de sesión + `00_ESTADO_ACTUAL` + `_INDICE`, con `## Aprendizajes`.
 7. **Diseño (solo perfiles con UI):** Impeccable obligatorio; `PRODUCT.md` + `DESIGN.md`; `npx impeccable detect src/` en 0 findings.
 8. **GitHub:** ramas `feature/`, `bugfix/`, `chore/`, `hotfix/`; Conventional Commits; nunca a `main` sin PR.
 
+- **Rendimiento web (§4.14):** obligatorio con UI pública. Protocolo de 7 pasos (baseline → inventario de bytes → descargas duplicadas → imágenes → transporte → dispositivo del visitante → origen/CDN); sin medición antes/después (bytes por viewport en ≥3 corridas, mismos scripts y rutas) no hay entrega. Detalle en guía §4.14.
+
 ## Lectura eficiente (guía §0.21)
 - **N0** reglas globales (auto) · **N1** `AGENTS.md` del proyecto (auto) · **N2** este resumen · **N3** solo las secciones de la tarea · **N4** guía completa solo en onboarding o cambio MAJOR.
 - **Prohibido** releer lo que ya está en contexto o recargar la guía completa tras una compactación.
-- Matriz tarea → secciones: UI §4.11/§4.13 · datos §6.1 · lógica §6.2 · deploy §0.9 · agentes §0.14 · memoria §0.15 · REA §0.18 · sesiones §0.12 · autoaprendizaje §0.20 · stack §0.11.
+- Matriz tarea → secciones: UI §4.11/§4.13 · datos §6.1 · lógica §6.2 · deploy §0.9 · agentes §0.14 · memoria §0.15 · REA §0.18 · sesiones §0.12 · autoaprendizaje §0.20 · stack §0.11 · rendimiento web §4.14.
 - Réplicas que comparten Redis/DB consumen las mismas colas: retirar de inmediato o aislar. Auditar variables de comportamiento (OUTBOUND_MODE…) en cada deploy.
 
 ## Dónde está cada cosa

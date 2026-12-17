@@ -1,9 +1,10 @@
 import { defineConfig } from "@playwright/test";
 
 /**
- * E2E over the real static export (out/) served under its GitHub Pages base
- * path. Uses the system Chrome (channel: "chrome") so no browser download is
- * needed. Run `npm run check` first (it builds out/), then `npm run test:e2e`.
+ * E2E over the real static export (out/) served at the root of
+ * http://localhost:4173, like https://provinciadevelez.com in production.
+ * Uses the system Chrome (channel: "chrome") so no browser download is needed.
+ * Run `npm run check` first (it builds out/), then `npm run test:e2e`.
  */
 export default defineConfig({
   testDir: "./e2e",
@@ -13,7 +14,7 @@ export default defineConfig({
   expect: { timeout: 10_000 },
   reporter: [["list"]],
   use: {
-    baseURL: "http://localhost:4173/masato-la-provincia-de-velez/",
+    baseURL: "http://localhost:4173/",
     channel: "chrome",
     headless: true,
     viewport: { width: 1440, height: 900 },
@@ -21,7 +22,7 @@ export default defineConfig({
   },
   webServer: {
     command: "node scripts/serve-out.mjs",
-    url: "http://localhost:4173/masato-la-provincia-de-velez/",
+    url: "http://localhost:4173/",
     reuseExistingServer: true,
     timeout: 30_000,
   },

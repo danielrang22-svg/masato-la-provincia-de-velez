@@ -1,12 +1,10 @@
 /**
- * Prefixes public assets with the deploy base path (GitHub Pages serves the
- * landing from /masato-la-provincia-de-velez). Mirrors next.config.ts.
+ * Prefixes public assets with the deploy base path. Production lives at the
+ * root of https://provinciadevelez.com (base path ""). Only a rollback to
+ * GitHub Pages under /<repo> needs NEXT_PUBLIC_BASE_PATH set at build time.
  */
-const REPO_BASE_PATH = "/masato-la-provincia-de-velez";
-
 export const BASE_PATH = (
-  process.env.NEXT_PUBLIC_BASE_PATH ??
-  (process.env.NODE_ENV === "production" ? REPO_BASE_PATH : "")
+  process.env.NEXT_PUBLIC_BASE_PATH ?? ""
 ).replace(/\/+$/, "");
 
 export function asset(path: string): string {

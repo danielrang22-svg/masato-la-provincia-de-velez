@@ -1,13 +1,13 @@
-<!-- GENERADO desde AGENTS.md | Vibe Forge V1.20 | No editar a mano -->
+<!-- GENERADO desde AGENTS.md | Vibe Forge V1.23 | No editar a mano -->
 # Reglas - masato-la-provincia-de-velez
 > Claude Code. Lee este archivo como memoria del proyecto.
-> Fuente: `AGENTS.md` en la raíz. Guía maestra V1.20 (OBLIGATORIA): `C:\Users\USUARIO\OneDrive\Documentos\PROYECTOS\Guia Programacion de Proyectos.md`.
+> Fuente: `AGENTS.md` en la raíz. Guía maestra V1.23 (OBLIGATORIA): `C:\Users\USUARIO\OneDrive\Documentos\PROYECTOS\Guia Programacion de Proyectos.md`.
 
 ---
 
 # AGENTS.md — Masato La Provincia de Velez
-# Make It Easy | Vibe Forge V1.20 | Tool-agnostic (OpenCode / Codex / ZCode / Kilo / Antigravity)
-# GUIA MAESTRA OBLIGATORIA (leer antes de escribir codigo): C:\Users\USUARIO\OneDrive\Documentos\PROYECTOS\Guia Programacion de Proyectos.md (V1.20)
+# Make It Easy | Vibe Forge V1.23 | Tool-agnostic (OpenCode / Codex / ZCode / Kilo / Antigravity)
+# GUIA MAESTRA OBLIGATORIA (leer antes de escribir codigo): C:\Users\USUARIO\OneDrive\Documentos\PROYECTOS\Guia Programacion de Proyectos.md (V1.23)
 # Reglas globales: ~/.agents/reglas/GLOBAL.md
 # ⚠️ Este archivo es la FUENTE de las reglas del proyecto. Los espejos por herramienta
 #    (CLAUDE.md, GEMINI.md, .cursor/rules/, .windsurf/rules/, copilot-instructions.md)
@@ -124,6 +124,13 @@ _SESIONES/  → 00_ESTADO_ACTUAL.md, _INDICE.md, _PLANTILLA.md, YYYY-MM-DD_HHmm_
 - Formato: objetivo, decisiones, cambios por archivo, aprendizajes (§0.20), pendientes, próximo paso, comandos.
 - Sin secretos ni valores de `.env`. Historial append-only. Máximo ~150 líneas por archivo.
 - Si el estado contradice al código/tests, gana el código y se corrige el estado.
+
+## RENDIMIENTO WEB (OBLIGATORIO — guía §4.14)
+- Aplica SIEMPRE al crear o modificar una página, landing o web app con UI pública. Procedimiento completo: guía §4.14 (protocolo de 7 pasos) y Feedback Loop (§4.13).
+- Sin medición antes/después no hay entrega: baseline reproducible (bytes transferidos y peticiones por ruta/viewport + fases de conexión, ≥3 corridas) guardado en `_SESIONES`; reportar bytes antes/después por viewport.
+- Orden de impacto: 1) baseline → 2) inventario de bytes (`public/`: PNG>40 KB, webp>90 KB, videos, fuentes) → 3) eliminar descargas duplicadas (dos `<img>` conmutadas por CSS; `currentSrc` por viewport) → 4) imágenes (PNG→WebP q80, og:image JPG q85 ≤1200 px, `loading="lazy"` solo bajo el doblez, preload + `fetchPriority="high"` en el LCP) → 5) transporte (`.gz`+`.br` estáticos en nginx, hash → `Cache-Control immutable 1y`, HTML con `stale-while-revalidate`/`stale-if-error`, cabeceras de seguridad, `open_file_cache`) → 6) dispositivo del visitante (Service Worker versionado por BUILD_ID con test offline, Speculation Rules, preload de fuentes) → 7) origen/CDN (TLS frío lento → CDN en el borde).
+- Anti-patrones prohibidos: `loading="lazy"` en imagen LCP visible; dos `<img>` conmutadas por CSS; `add_header` a nivel server creyendo que hereda; PNG de MB como preview social; caché sin versionado; medir solo con Lighthouse/PSI anónimo.
+- Gate adicional: entrega web solo pasa con bytes por viewport medidos en producción + métricas antes/después en `_SESIONES` y en el informe al cliente (mismos scripts, mismas rutas, mismos píxeles).
 
 ## PROHIBICIONES ABSOLUTAS
 - NO usar librerías fuera del stack sin aprobación en STACK_DECISIONES.md

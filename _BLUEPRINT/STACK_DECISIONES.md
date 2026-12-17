@@ -11,7 +11,7 @@
 | Estado | React + `useSyncExternalStore` sobre store propio + `localStorage` (`lpv_cart`) | Sin backend; carrito persistente e hidratación segura |
 | Tests | Vitest + Testing Library + jsdom | Gate de tests del proyecto |
 | Imágenes | `sharp` (procesado puntual) + `next/image` sin optimizador | Export estático; imágenes locales 1024×768 |
-| Deploy | Export estático (`output: "export"`) + GitHub Pages (rama `gh-pages`, paquete `gh-pages`) | URL pública inmediata sin logins extra; el CLI de Vercel tenía token inválido |
+| Deploy | Export estático (`output: "export"`) + GitHub Pages (rama `gh-pages`, paquete `gh-pages`) con dominio propio `provinciadevelez.com` (Hostinger DNS) | `public/CNAME`, `basePath` vacío y `SITE.productionUrl` = https://provinciadevelez.com; rollback a subruta con `NEXT_PUBLIC_BASE_PATH` (ver `DOMINIO.md`) |
 
 ## Descartado
 - **Supabase / Prisma**: no hay datos que persistir en servidor; el pedido viaja por WhatsApp.
