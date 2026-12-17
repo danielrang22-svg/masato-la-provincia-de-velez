@@ -4,7 +4,7 @@
 
 | Fecha | Archivo | Tema | Resultado |
 |---|---|---|---|
-| 2026-12-17 | 2026-12-17_0000_dominio-provinciadevelez.md | Dominio propio provinciadevelez.com | En curso (DNS Hostinger) |
+| 2026-12-17 | 2026-12-17_0000_dominio-provinciadevelez.md | Dominio propio provinciadevelez.com | Hecho — HTTPS activo y verificado |
 | 2026-12-14 21:25 | 2026-12-14_2125_pruebas-completas-e2e.md | Pruebas de pedido completo + E2E Playwright | Hecho |
 | 2026-12-14 21:05 | 2026-12-14_2105_mantecada-precio-title-seo.md | Precio mantecada + title/SEO | Hecho |
 | 2026-12-14 20:47 | 2026-12-14_2047_fotos-reales-banner-seo.md | Fotos reales + banner + SEO | Hecho |
