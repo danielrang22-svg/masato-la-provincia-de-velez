@@ -1,5 +1,5 @@
 # PLAN_DE_TRABAJO — Masato La Provincia de Vélez
-Actualizado: 2026-12-17 12:48 | Sesión: normalizacion-v1-25
+Actualizado: 2026-12-18 12:04 | Sesión: plan-trabajo-github-v1-27-28
 
 ## Hecho
 | # | Tarea | Estado |
@@ -36,3 +36,4 @@ Actualizado: 2026-12-17 12:48 | Sesión: normalizacion-v1-25
 | Fecha | Sesión | Cambio / ajuste | Tareas afectadas |
 |---|---|---|---|
 | 2026-12-17 12:48 | normalizacion-v1-25 | Normalización V1.25: plan alineado con regla global (actualización obligatoria por sesión) | — |
+| 2026-12-18 12:04 | plan-trabajo-github-v1-27-28 | V1.27: pruebas de navegador por feature + Feedback Loop completo; V1.28: guía como RAG local (índice + mapa + búsqueda). Plan revisado y subido a GitHub. | — |
