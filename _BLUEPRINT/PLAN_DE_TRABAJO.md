@@ -1,5 +1,5 @@
 # PLAN_DE_TRABAJO — Masato La Provincia de Vélez
-Actualizado: 2026-12-31 07:59 | Sesión: vps-limites-autorizacion-v1-30
+Actualizado: 2026-12-31 08:08 | SesiÃ³n: replicacion-vps-v1-31
 
 ## Hecho
 | # | Tarea | Estado |
@@ -39,3 +39,8 @@ Actualizado: 2026-12-31 07:59 | Sesión: vps-limites-autorizacion-v1-30
 | 2026-12-18 12:04 | plan-trabajo-github-v1-27-28 | V1.27: pruebas de navegador por feature + Feedback Loop completo; V1.28: guía como RAG local (índice + mapa + búsqueda). Plan revisado y subido a GitHub. | — |
 | 2026-12-31 07:21 | mantenimiento-mcps-versiones-v1-29 | V1.29: revision obligatoria de MCPs/skills/versiones (guia 0.24 + GLOBAL 23) y Hostinger MCP global; plan revisado y subido a GitHub. | — |
 | 2026-12-31 07:59 | vps-limites-autorizacion-v1-30 | V1.30: regla de agentes en VPS (limites reales, paridad, seguridad); NO clonar proyectos en VPS sin autorizacion explicita. Plan revisado y subido a GitHub. | — |
+
+## BitÃ¡cora de cambios
+| Fecha | SesiÃ³n | Cambio / ajuste | Tareas afectadas |
+|---|---|---|---|
+| 2026-12-31 08:08 | replicacion-vps-v1-31 | V1.31: regla de agentes en VPS (limites reales, paridad, seguridad); NO clonar proyectos en VPS sin autorizacion explicita. Plan revisado y subido a GitHub. | â€” |
